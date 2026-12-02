@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-01T16:04:29.822953+00:00",
+  "synced_at": "2026-12-02T13:52:29.310593+00:00",
   "term": "Fall 2026",
   "course_count": 4,
   "assignments": [
@@ -231,8 +231,8 @@
       "release": "2026-11-18 09:00:00 -0800",
       "due": "2026-12-01 23:59:00 -0800",
       "late_due": "2026-12-03 23:59:00 -0800",
-      "completed": false,
-      "url": "https://www.gradescope.com/courses/1344528/assignments/9083920"
+      "completed": true,
+      "url": "https://www.gradescope.com/courses/1344528/assignments/9083920/submissions/452792753"
     },
     {
       "id": "gradescope:1364686:8459249",
@@ -444,6 +444,17 @@
       "url": "https://www.gradescope.com/courses/1364686/assignments/9022658/submissions/450388167"
     },
     {
+      "id": "gradescope:1364686:9061256",
+      "source": "gradescope",
+      "course": "COMPSCI 152-LEC-001",
+      "title": "Midterm 2",
+      "release": null,
+      "due": null,
+      "late_due": null,
+      "completed": true,
+      "url": "https://www.gradescope.com/courses/1364686/assignments/9061256/submissions/448627063"
+    },
+    {
       "id": "gradescope:1364686:9072736",
       "source": "gradescope",
       "course": "COMPSCI 152-LEC-001",
@@ -642,6 +653,17 @@
       "url": "https://www.gradescope.com/courses/1370577/assignments/8613440"
     },
     {
+      "id": "gradescope:1370577:8613488",
+      "source": "gradescope",
+      "course": "CS 182/282",
+      "title": "Homework 13",
+      "release": "2026-11-25 22:59:00 -0800",
+      "due": "2026-12-02 22:59:00 -0800",
+      "late_due": "2026-12-11 23:59:00 -0800",
+      "completed": false,
+      "url": "https://www.gradescope.com/courses/1370577/assignments/8613488"
+    },
+    {
       "id": "gradescope:1370577:Quiz 1 - 101",
       "source": "gradescope",
       "course": "CS 182/282",
@@ -816,6 +838,28 @@
       "late_due": "2026-12-05 23:59:00 -0800",
       "completed": false,
       "url": "https://www.gradescope.com/courses/1370577/assignments/9117037"
+    },
+    {
+      "id": "gradescope:1370577:9140090",
+      "source": "gradescope",
+      "course": "CS 182/282",
+      "title": "final report V2",
+      "release": "2026-12-01 15:22:00 -0800",
+      "due": "2026-12-07 22:59:00 -0800",
+      "late_due": "2026-12-07 23:59:00 -0800",
+      "completed": false,
+      "url": "https://www.gradescope.com/courses/1370577/assignments/9140090"
+    },
+    {
+      "id": "gradescope:1370577:9140207",
+      "source": "gradescope",
+      "course": "CS 182/282",
+      "title": "Final Project Submission, GitHub link in the PDF",
+      "release": "2026-12-01 15:47:00 -0800",
+      "due": "2026-12-12 22:59:00 -0800",
+      "late_due": "2026-12-12 23:59:00 -0800",
+      "completed": false,
+      "url": "https://www.gradescope.com/courses/1370577/assignments/9140207"
     },
     {
       "id": "gradescope:1421846:8788068",
