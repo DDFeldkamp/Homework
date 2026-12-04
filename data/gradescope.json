@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-04T09:40:44.093542+00:00",
+  "synced_at": "2026-12-04T19:03:29.791361+00:00",
   "term": "Fall 2026",
   "course_count": 4,
   "assignments": [
@@ -233,6 +233,17 @@
       "late_due": "2026-12-03 23:59:00 -0800",
       "completed": true,
       "url": "https://www.gradescope.com/courses/1344528/assignments/9083920/submissions/452792753"
+    },
+    {
+      "id": "gradescope:1344528:9158891",
+      "source": "gradescope",
+      "course": "CBE 162",
+      "title": "Course Project",
+      "release": "2026-10-30 23:59:00 -0700",
+      "due": "2026-12-08 23:59:00 -0800",
+      "late_due": "2026-12-10 23:59:00 -0800",
+      "completed": false,
+      "url": "https://www.gradescope.com/courses/1344528/assignments/9158891"
     },
     {
       "id": "gradescope:1364686:8459249",
