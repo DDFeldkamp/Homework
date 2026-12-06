@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-06T03:14:55.364128+00:00",
+  "synced_at": "2026-12-06T13:29:10.833265+00:00",
   "term": "Fall 2026",
   "course_count": 4,
   "assignments": [
@@ -840,7 +840,7 @@
       "url": "https://www.gradescope.com/courses/1370577"
     },
     {
-      "id": "gradescope:1370577:9117037",
+      "id": "gradescope:1370577:final report V1",
       "source": "gradescope",
       "course": "CS 182/282",
       "title": "final report V1",
@@ -848,7 +848,7 @@
       "due": "2026-11-24 23:59:00 -0800",
       "late_due": "2026-12-05 23:59:00 -0800",
       "completed": false,
-      "url": "https://www.gradescope.com/courses/1370577/assignments/9117037"
+      "url": "https://www.gradescope.com/courses/1370577"
     },
     {
       "id": "gradescope:1370577:9140090",
